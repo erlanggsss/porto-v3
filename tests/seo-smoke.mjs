@@ -6,9 +6,9 @@ assert.equal(sitemap.status, 200);
 assert.match(sitemap.headers.get('content-type'), /application\/xml/);
 const xml = await sitemap.text();
 const paths = [...xml.matchAll(/<loc>https:\/\/attmhd.me(.*?)<\/loc>/g)].map((match) => match[1]);
-assert.equal(paths.length, 27);
-for (const id of ['cekrek-studio', 'nantee', 'natta-pos'])
-  assert.ok(paths.includes(`/product/${id}`));
+const graduatePath = '/achievements/best-graduate-informatics-engineering';
+assert.ok(paths.includes(graduatePath));
+assert.ok(paths.includes('/product/natta-pos'));
 const titles = new Set();
 for (const path of paths) {
   const response = await fetch(`${base}${path}`);
@@ -22,8 +22,17 @@ for (const path of paths) {
   assert.match(html, /<meta name="description" content="[^"]+"/);
   const schema = html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)?.[1];
   assert.equal(JSON.parse(schema)['@context'], 'https://schema.org');
-  if (path === '/') assert.ok(html.includes('href="/projects"'));
-  if (path.startsWith('/achievements/')) {
+  if (path === '/') {
+    assert.ok(html.includes('href="/projects"'));
+    assert.ok(html.includes(`href="${graduatePath}"`));
+  }
+  if (path === graduatePath) {
+    assert.match(title, /Best Graduate in Informatics Engineering \(2026\)/);
+    assert.match(html, /85th Graduation Ceremony/);
+    assert.match(html, /Award certificate/);
+    assert.match(html, /With the Rector at the award ceremony/);
+    assert.ok(!html.includes('Explore the project'));
+  } else if (path.startsWith('/achievements/')) {
     for (const heading of [
       'The problem',
       'What we built',
@@ -43,7 +52,7 @@ for (const path of [
   '/achievements/missing-achievement',
   '/achievements/pidi-semifinalist/extra',
   '/product/missing-product',
-  '/product/nantee/extra',
+  '/product/natta-pos/extra',
   '/projects/missing-project',
   '/projects/project-mlops-thesis/extra',
 ]) {

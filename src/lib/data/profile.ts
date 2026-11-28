@@ -8,13 +8,15 @@ export type ProfileData = {
   websiteDisplay: string;
   linkedin: string;
   github: string;
+  banner: string;
 };
 
 export const profileData: ProfileData = {
   name: 'Muhammad Attan',
   handle: '@attmhd',
+  banner: 'Open for Software Engineering & Full-Stack opportunities.',
   // bio: 'Passionate about building products and software engineering, with a strong interest in platform engineering (DevOps, MLOps, SysAdmin).',
-  bio: 'Taking a short break through December to strengthen my technical skills and prepare for new challenges in technology. Exploring opportunities in Software Engineering, AI Engineering, and Enterprise Technology. Eager to learn, grow, and contribute in junior-level roles starting in early 2027.',
+  bio: 'Exploring opportunities in Software Engineering, AI Engineering, and Enterprise Technology. Eager to learn, grow, and contribute in junior-level roles.',
   role: 'Software Engineer',
   location: 'Padang, West Sumatera',
   website: 'https://attmhd.me',

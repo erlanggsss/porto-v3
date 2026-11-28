@@ -47,7 +47,10 @@ export const load: PageServerLoad = ({ params }) => {
   if (achievement)
     return {
       menu: 'Home' as const,
-      title: `${achievement.projectName} — ${achievement.title} | Muhammad Attan`,
+      title:
+        achievement.projectId !== undefined
+          ? `${achievement.projectName} — ${achievement.title} | Muhammad Attan`
+          : `${achievement.title} (${achievement.year}) | Muhammad Attan`,
       description: achievement.summary,
       project: null,
       product: null,

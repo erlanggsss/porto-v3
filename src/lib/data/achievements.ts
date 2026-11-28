@@ -1,13 +1,18 @@
-export type Achievement = {
+type AchievementPhoto = { src: string | null; alt: string; caption?: string };
+
+type AchievementInfo = {
   id: string;
   title: string;
   event: string;
   year: string;
   url?: string;
   liveUrl?: string;
+  summary: string;
+};
+
+type ProjectAchievement = {
   projectId: string;
   projectName: string;
-  summary: string;
   problem: string;
   solution: string;
   vision: string;
@@ -18,10 +23,37 @@ export type Achievement = {
   teamMembers: { name: string; role: string; url?: string; avatar?: string }[];
   contributions: string[];
   // Set src to an imported team photo or public image URL; null shows the 404 placeholder.
-  gallery: { src: string | null; alt: string }[];
+  gallery: AchievementPhoto[];
 };
 
+type AcademicAchievement = {
+  projectId?: never;
+  gallery: (AchievementPhoto & { caption: string })[];
+};
+
+export type Achievement = AchievementInfo & (ProjectAchievement | AcademicAchievement);
+
 export const achievements: Achievement[] = [
+  {
+    id: 'best-graduate-informatics-engineering',
+    title: 'Best Graduate in Informatics Engineering',
+    event: '85th Graduation Ceremony, Institut Teknologi Padang (ITP)',
+    year: '2026',
+    summary:
+      'Named the Best Graduate of the Informatics Engineering program at Institut Teknologi Padang’s 85th Graduation Ceremony in 2026.',
+    gallery: [
+      {
+        src: '/gallery/sertifikat-penghargaan-itp.jpeg',
+        alt: 'Best Graduate award certificate from Institut Teknologi Padang',
+        caption: 'Award certificate',
+      },
+      {
+        src: '/gallery/wisuda.png',
+        alt: 'Muhammad Attan with the Rector of Institut Teknologi Padang at the award ceremony',
+        caption: 'With the Rector at the award ceremony',
+      },
+    ],
+  },
   {
     id: 'pidi-semifinalist',
     title: 'Semifinalist',
