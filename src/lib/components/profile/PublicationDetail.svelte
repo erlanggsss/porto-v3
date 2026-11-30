@@ -1,4 +1,4 @@
-<script lang="ts">
+<!-- <script lang="ts">
   import Icon from '@iconify/svelte';
   import type { Publication } from '$lib/data/publications';
 
@@ -59,4 +59,4 @@
       {/each}
     </div>
   </div>
-</section>
+</section> -->

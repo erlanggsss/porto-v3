@@ -1,12 +1,9 @@
-import logoAvenir from '$lib/assets/images/logo-avenir.webp';
-import logoOrbit from '$lib/assets/images/logo-orbit-future-academy.webp';
-import logoStifarm from '$lib/assets/images/logo-stifarm.webp';
-import logoAppskep from '$lib/assets/images/logo-appskep.webp';
+import logoArcade from '$lib/assets/images/logo-arcade.webp';
 import logoBangkit from '$lib/assets/images/logo-bangkit.webp';
-import logoNatta from '$lib/assets/images/natta-icon.png';
-import logoItp from '$lib/assets/images/logo-itp.png';
-import logoSmart from '$lib/assets/images/logo-smart.webp';
-import logoMayora from '$lib/assets/images/logo-mayora.webp';
+import logoHimtika from '$lib/assets/images/logo-himtika.webp';
+import logoObor from '$lib/assets/images/logo-obor.webp';
+import logoOrbit from '$lib/assets/images/logo-orbit-future-academy.webp';
+import logoPerumnas from '$lib/assets/images/logo-perumnas.webp';
 
 export type ExperienceItem = {
   company: string;
@@ -20,100 +17,92 @@ export type ExperienceItem = {
 
 export const experiences: ExperienceItem[] = [
   {
-    company: 'PT. Avenir Fortuna Corporindo',
-    role: 'Web Developer',
-    type: 'Remote',
-    logo: logoAvenir,
-    period: 'Sep 2026',
-    description: [
-      'Developed and maintained a Laravel web application by implementing features, fixing bugs, and improving application workflows.',
-      'Improved role-based access and registration flows, and troubleshot email-service issues.',
-      'Implemented HTTP security headers, improving the SecurityHeaders.com evaluation from Grade F to Grade A.',
-    ],
-    tags: ['Laravel', 'PHP', 'MySQL', 'Role-based Access', 'Security Headers'],
-  },
-  {
     company: 'Orbit Future Academy',
     role: 'AWS re/Start Trainee',
     type: 'Remote',
     logo: logoOrbit,
     period: 'Mar 2026 - Jun 2026',
     description: [
-      'Completed the AWS re/Start cloud computing training program through Orbit Future Academy.',
-      'Built foundational skills in AWS, Linux, networking, databases, security, and Python through hands-on learning.',
+      'Completed AWS re/Start cloud training through Orbit Future Academy, covering AWS infrastructure, Linux, networking, databases, and security.',
+      'Developed foundational cloud engineering skills through hands-on labs in AWS, Python, and Linux.',
     ],
     tags: ['AWS', 'Cloud Computing', 'Linux', 'Networking', 'Python', 'Databases'],
   },
-  // {
-  //   company: 'Natta Std',
-  //   role: 'Product Wizard',
-  //   type: 'Padang, Indonesia',
-  //   logo: logoNatta,
-  //   period: 'Oct 2025 - Present',
-  //   description: [
-  //     'Currently developing Natta POS, Natta NFC, and Natta SBC.',
-  //     'Contribute to product planning and hands-on software development alongside the team.',
-  //   ],
-  //   tags: ['Product Development', 'Software Development', 'POS', 'NFC'],
-  // },
   {
-    company: 'STIFARM Padang',
-    role: 'Android Developer',
-    type: 'Padang, Indonesia',
-    period: 'Sep 2025 - Oct 2025',
-    logo: logoStifarm,
-    description: [
-      'Built an Android POS system using Kotlin and Jetpack Compose for laboratory equipment and material usage transactions.',
-      'Replaced manual transaction recording with a digital workflow.',
-      'Integrated PDF invoice generation and thermal receipt printing for transaction documentation and reporting.',
-    ],
-    tags: ['Kotlin', 'Jetpack Compose', 'Android', 'POS', 'PDF', 'Thermal Printing'],
-  },
-  {
-    company: 'PT. Aplikasi Kriya Pratama',
-    role: 'AI Intern',
-    type: 'Padang, Indonesia',
-    logo: logoAppskep,
+    company: 'Google Cloud Arcade Fasilitator',
+    role: 'Fasilitator',
+    type: 'Remote',
+    logo: logoArcade,
     period: 'Jul 2025 - Sep 2025',
     description: [
-      'Designed and developed a RAG chatbot for contextual question answering from educational video content.',
-      'Collaborated with the CTO on rapid prototyping and technical validation.',
-      'Integrated AI, backend, vector search, and caching components into a deployable architecture.',
+      'Guided 35 participants through hands-on Google Cloud Platform (GCP) labs and cloud computing exercises.',
+      'Provided technical support, troubleshooting, and guidance on cloud concepts and best practices.',
+      'Collaborated with technical teams to facilitate cloud learning sessions and improve participant engagement. ',
     ],
-    tags: ['RAG', 'Python', 'FastAPI', 'Qdrant', 'Redis', 'Docker'],
+    tags: ['Leadership', 'GCP', 'Cloud Computing', 'Node.js', 'Linux', 'Docker'],
+  },
+  {
+    company: 'Perumnas',
+    role: 'Administration Staff',
+    type: 'Bogor, Indonesia',
+    logo: logoPerumnas,
+    period: 'Mar 2025 - Jun 2025',
+    description: [
+      'Managed and maintained administrative data using Microsoft Excel.',
+      'Organized, archived, and maintained administrative documents and records.',
+      'Prepared data reports and summaries while supporting the Marketing team with administrative tasks.',
+    ],
+    tags: ['Excel', 'Database', 'Marketing', 'Administration'],
   },
   {
     company: 'Bangkit Academy',
     role: 'Machine Learning Cohort',
     type: 'Remote',
     logo: logoBangkit,
-    period: 'Sep 2024 - Dec 2024',
+    period: 'Sep 2024 - Dec 2025',
     description: [
       'Completed the intensive Machine Learning learning path in Bangkit Academy 2024, a Google-led program developed with Indonesia’s Ministry of Education, Culture, Research, and Technology.',
-      'Studied Python, machine learning, TensorFlow, computer vision, and cloud deployment through more than 900 hours of technical learning, soft skills, English, and hands-on projects.',
-      'Bangkit was supported by industry founding partners including GoTo and Traveloka.',
+      'Led a team of 7 to develop "FindUp", an talent-matching platform, managing the end-to-end ML pipeline.',
+      'Built a BERT-based CV scoring model and a DistilBERT + K-Means pipeline for candidate skill mapping',
     ],
     tags: ['Python', 'Machine Learning', 'Computer Vision', 'TensorFlow', 'Image Classification'],
   },
   {
-    company: 'Institut Teknologi Padang',
-    role: 'Lab Assistant',
-    type: 'Padang, Indonesia',
-    period: 'Feb 2023 - Jun 2023',
-    logo: logoItp,
+    company: 'Bangkit Academy',
+    role: 'Cloud Computing Cohort',
+    type: 'Remote',
+    logo: logoBangkit,
+    period: 'Sep 2023 - Jan 2024',
+    description: [
+      'Completed the intensive Machine Learning learning path in Bangkit Academy 2024, a Google-led program developed with Indonesia’s Ministry of Education, Culture, Research, and Technology.',
+      'Graduated with distinction, ranking among the top 10% of the cohort.',
+      'Led the Cloud Computing team in developing scalable APIs and integrating GCP services for a parenting and psychology consultation application.',
+    ],
+    tags: ['Python', 'Machine Learning', 'Computer Vision', 'TensorFlow', 'Image Classification'],
   },
-  // {
-  //   company: 'PT SMART Tbk.',
-  //   role: 'Marsho Operator',
-  //   type: 'Marunda, Indonesia',
-  //   period: 'Mar 2019 - Aug 2022',
-  //   logo: logoSmart,
-  // },
-  // {
-  //   company: 'PT Kakao Mas Gemilang',
-  //   role: 'Student Intern',
-  //   type: 'Batu Ceper, Indonesia',
-  //   period: 'Sep 2017 - Nov 2017',
-  //   logo: logoMayora,
-  // },
+  {
+    company: 'OBOR UNSIKA',
+    role: 'Public Relation',
+    type: 'Karawang, Indonesia',
+    period: 'Feb 2023 - Jun 2023',
+    logo: logoObor,
+    description: [
+      'Managed organizational social media accounts to increase online presence and audience engagement.',
+      'Designed digital content and promotional materials, including member profiles, event posters, and official merchandise mockups.',
+      'Built and maintained external relationships with other organizations to support collaboration and partnerships.',
+    ],
+    tags: ['Public Speaking', 'Copywriting', 'Sosial Media Specialist', 'Graphic Design'],
+  },
+  {
+    company: 'Himpunan Mahasiswa Teknik Informatika UNSIKA',
+    role: 'Public Relation',
+    type: 'Karawang, Indonesia',
+    period: 'Feb 2023 - Jun 2023',
+    logo: logoHimtika,
+    description: [
+      'Conducted comparative studies with public relations teams from other universities to exchange insights and best practices.',
+      'Negotiated with companies to establish media partnerships and support organizational activities.',
+    ],
+    tags: ['Public Speaking', 'Copywriting'],
+  },
 ];

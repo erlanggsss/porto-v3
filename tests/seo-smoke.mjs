@@ -18,7 +18,7 @@ for (const path of paths) {
   assert.ok(title, path);
   assert.ok(!titles.has(title), `Duplicate title: ${title}`);
   titles.add(title);
-  assert.ok(html.includes(`rel="canonical" href="https://attmhd.me${path}"`), path);
+  assert.ok(html.includes(`rel="canonical" href="https://erlanggsss.vercel.app${path}"`), path);
   assert.match(html, /<meta name="description" content="[^"]+"/);
   const schema = html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)?.[1];
   assert.equal(JSON.parse(schema)['@context'], 'https://schema.org');

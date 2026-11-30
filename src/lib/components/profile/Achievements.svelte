@@ -1,4 +1,4 @@
-<script lang="ts">
+<!-- <script lang="ts">
   import Icon from '@iconify/svelte';
   import { achievements } from '$lib/data/achievements';
 </script>
@@ -31,4 +31,4 @@
       </li>
     {/each}
   </ul>
-</section>
+</section> -->

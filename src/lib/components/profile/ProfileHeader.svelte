@@ -76,9 +76,9 @@
 
     <!-- NAME -->
     <div class="mt-10">
-      <h1 class="text-3xl font-semibold tracking-tight text-black">Muhammad Attan</h1>
+      <h1 class="text-3xl font-semibold tracking-tight text-black">{profileData.name}</h1>
 
-      <p class="text-base text-gray-500">@attmhd</p>
+      <p class="text-base text-gray-500">{profileData.handle}</p>
     </div>
 
     <!-- BIO -->
@@ -96,14 +96,14 @@
         <div class="flex items-center gap-2">
           <Icon icon="lucide:briefcase" width={18} height={18} />
 
-          <span>Software Engineer</span>
+          <span>{profileData.role}</span>
         </div>
 
         <!-- LOCATION -->
         <div class="flex items-center gap-2">
           <Icon icon="lucide:map-pin" width={18} height={18} />
 
-          <span>Padang, West Sumatera</span>
+          <span>{profileData.location}</span>
         </div>
       </div>
 
@@ -111,8 +111,8 @@
       <div class="flex w-full items-center gap-4 sm:ml-auto sm:w-auto">
         <!-- LINKEDIN -->
         <a
-          href="https://linkedin.com/in/attmhd"
-          aria-label="Muhammad Attan on LinkedIn"
+          href={profileData.linkedin}
+          aria-label={`${profileData.name} on LinkedIn`}
           target="_blank"
           rel="noreferrer"
           class="flex items-center gap-2 transition hover:text-black"
@@ -122,8 +122,8 @@
 
         <!-- GITHUB -->
         <a
-          href="https://github.com/attmhd"
-          aria-label="Muhammad Attan on GitHub"
+          href="https://github.com/erlanggsss"
+          aria-label="Muhammad Erlangga Prasetya on GitHub"
           target="_blank"
           rel="noreferrer"
           class="flex items-center gap-2 transition hover:text-black"
@@ -133,24 +133,13 @@
 
         <!-- LEETCODE -->
         <a
-          href="https://leetcode.com/u/attmhd"
-          aria-label="Muhammad Attan on LeetCode"
+          href="https://www.credly.com/users/erlanggoat"
+          aria-label="Muhammad Erlangga Prasetya on LeetCode"
           target="_blank"
           rel="noreferrer"
           class="flex items-center gap-2 transition hover:text-black"
         >
-          <Icon icon="simple-icons:leetcode" width={18} height={18} />
-        </a>
-
-        <!-- MEDIUM -->
-        <a
-          href="https://attmhd.medium.com/"
-          aria-label="Muhammad Attan on Medium"
-          target="_blank"
-          rel="noreferrer"
-          class="flex items-center gap-2 transition hover:text-black"
-        >
-          <Icon icon="simple-icons:medium" width={18} height={18} />
+          <Icon icon="simple-icons:credly" width={18} height={18} />
         </a>
       </div>
     </div>

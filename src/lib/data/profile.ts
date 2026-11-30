@@ -12,15 +12,15 @@ export type ProfileData = {
 };
 
 export const profileData: ProfileData = {
-  name: 'Muhammad Attan',
-  handle: '@attmhd',
-  banner: 'Open for Software Engineering & Full-Stack opportunities.',
+  name: 'Muhammad Erlangga Prasetya',
+  handle: '@erlanggs',
+  banner: 'Open for Software Engineering & Data Analyst opportunities.',
   // bio: 'Passionate about building products and software engineering, with a strong interest in platform engineering (DevOps, MLOps, SysAdmin).',
-  bio: 'Exploring opportunities in Software Engineering, AI Engineering, and Enterprise Technology. Eager to learn, grow, and contribute in junior-level roles.',
+  bio: 'Exploring opportunities in Software Engineering, AI Engineering, and Data Stuff. Eager to learn, grow, and contribute in junior-level roles.',
   role: 'Software Engineer',
-  location: 'Padang, West Sumatera',
-  website: 'https://attmhd.me',
-  websiteDisplay: 'attmhd.me',
-  linkedin: 'https://linkedin.com/in/attmhd',
-  github: 'https://github.com/attmhd',
+  location: 'Bogor, West Java',
+  website: 'https://erlanggoat.me',
+  websiteDisplay: 'erlanggoat.me',
+  linkedin: 'https://linkedin.com/in/muhammaderlanggaprasetya',
+  github: 'https://github.com/erlanggsss',
 };

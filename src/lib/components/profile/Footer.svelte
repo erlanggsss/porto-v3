@@ -31,7 +31,9 @@
       </p>
 
       <a
-        href="mailto:attmhd2.work@gmail.com"
+        href="https://linkedin.com/in/muhammaderlanggaprasetya"
+        target="_blank"
+        rel="noreferrer"
         class="group mt-2 inline-flex items-center gap-2 text-xs rounded-lg bg-white px-4 py-2 font-medium text-black transition hover:bg-gray-100"
       >
         Get in touch
