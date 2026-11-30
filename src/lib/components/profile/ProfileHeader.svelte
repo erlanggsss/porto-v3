@@ -63,7 +63,7 @@
     <!-- DOWNLOAD CV -->
     <div class="flex justify-end pt-5">
       <a
-        href="https://drive.google.com/file/d/1ZUzloulgOKLxN1ImergkLxZKoKqDMCs5/view"
+        href="https://drive.google.com/file/d/1Tbn4ejiV4dCNgONm3_oa3JhIgeK0aWJ_/view"
         target="_blank"
         download
         aria-label="Download CV"
