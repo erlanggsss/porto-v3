@@ -21,7 +21,7 @@ export const experiences: ExperienceItem[] = [
     role: 'AWS re/Start Trainee',
     type: 'Remote',
     logo: logoOrbit,
-    period: 'Mar 2026 - Jun 2026',
+    period: 'Oct 2025 - Des 2025',
     description: [
       'Completed AWS re/Start cloud training through Orbit Future Academy, covering AWS infrastructure, Linux, networking, databases, and security.',
       'Developed foundational cloud engineering skills through hands-on labs in AWS, Python, and Linux.',
