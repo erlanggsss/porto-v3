@@ -59,7 +59,7 @@ export const experiences: ExperienceItem[] = [
     role: 'Machine Learning Cohort',
     type: 'Remote',
     logo: logoBangkit,
-    period: 'Sep 2024 - Dec 2025',
+    period: 'Sep 2024 - Jan 2025',
     description: [
       'Completed the intensive Machine Learning learning path in Bangkit Academy 2024, a Google-led program developed with Indonesia’s Ministry of Education, Culture, Research, and Technology.',
       'Led a team of 7 to develop "FindUp", an talent-matching platform, managing the end-to-end ML pipeline.',
@@ -84,7 +84,7 @@ export const experiences: ExperienceItem[] = [
     company: 'OBOR UNSIKA',
     role: 'Public Relation',
     type: 'Karawang, Indonesia',
-    period: 'Feb 2023 - Jun 2023',
+    period: 'Oct 2022 - Sep 2023',
     logo: logoObor,
     description: [
       'Managed organizational social media accounts to increase online presence and audience engagement.',
@@ -97,7 +97,7 @@ export const experiences: ExperienceItem[] = [
     company: 'Himpunan Mahasiswa Teknik Informatika UNSIKA',
     role: 'Public Relation',
     type: 'Karawang, Indonesia',
-    period: 'Feb 2023 - Jun 2023',
+    period: 'Dec 2021 - Nov 2022',
     logo: logoHimtika,
     description: [
       'Conducted comparative studies with public relations teams from other universities to exchange insights and best practices.',
